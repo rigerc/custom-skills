@@ -6,7 +6,7 @@ Create shareable AI agent skill registries for [Nosey](https://github.com/rigerc
 
 ## Skill catalog
 
-Registry: rigerc/custom-skills · 12 skills.
+Registry: rigerc/custom-skills · 13 skills.
 
 Generated from [skills-manifest.json](skills-manifest.json) and [skills-map.json](skills-map.json). Edit those sources or skill frontmatter, then regenerate this section.
 
@@ -20,9 +20,9 @@ Use when asked to lint, validate, troubleshoot, or improve AI coding-agent confi
 
 - agnix is detected \(config files: .agnix.toml; npm packages: agnix\)
 
-### [github-project-delegation](skills/github-project-delegation/SKILL.md)
+### [github-project-manager](skills/github-project-manager/SKILL.md)
 
-Plan and coordinate software projects in GitHub Projects v2 using the mcp-github-project-manager MCP server. Use for backlog triage, PRD-to-issue breakdown, sprint planning, human or AI-agent delegation, cross-agent handoffs, progress/risk reporting, review gates, and blocked or stale task recovery.
+Manage GitHub software-delivery work using the gh CLI and role-based T3 Code orchestration. Discover providers/models, explicitly ask which provider and model to assign to each active agent role before delegation, and coordinate scoped child tasks through orchestrator\_capabilities, delegate\_task, and task\_status. Use for issue triage, backlog grooming, GitHub Projects v2 boards, sprint and milestone planning, dependencies, parallel implementation, PR and CI coordination, standups, status reports, and releases. Trigger on gh issue, gh pr, gh project, kanban, sprint, project management, delegating code work, or coordinating multiple agent tasks.
 
 Available; no automatic recommendation.
 
@@ -65,6 +65,12 @@ Write, explain, validate, and render Knap templates for Markdown or text output.
 **Recommended when:**
 
 - Knap is detected \(npm packages: knap\)
+
+### [questlog-quests](skills/questlog-quests/SKILL.md)
+
+Create, edit, review, migrate, and troubleshoot Minecraft Questlog configuration. Use for quests, questlines, chapters, objectives, rewards, quest UI/display settings, and config/questlog files; also use when planning modpack progression, auditing existing Questlog content, or diagnosing missing, broken, stuck, or instantly-completing quests.
+
+Available; no automatic recommendation.
 
 ### [readme-crafter-skill](skills/readme-crafter-skill/SKILL.md)
 
