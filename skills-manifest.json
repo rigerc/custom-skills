@@ -1,4 +1,5 @@
 {
+  "$schema": "https://raw.githubusercontent.com/rigerc/nosey/main/schemas/registry/skills-manifest.schema.json",
   "schemaVersion": 1,
   "registryId": "rigerc/custom-skills",
   "skills": [
@@ -9,10 +10,10 @@
       "description": "Use when asked to lint, validate, troubleshoot, or improve AI coding-agent configuration files (SKILL.md, AGENTS.md, CLAUDE.md, hooks, MCP, or IDE agent rules), or to set up agnix checks in CI. Run the agnix CLI, explain its diagnostics, and apply explicitly requested safe fixes across Claude Code, Codex, Cursor, Copilot, Kiro, OpenCode, and related tools."
     },
     {
-      "id": "rigerc/custom-skills/github-project-delegation",
-      "name": "github-project-delegation",
-      "path": "skills/github-project-delegation/SKILL.md",
-      "description": "Plan and coordinate software projects in GitHub Projects v2 using the mcp-github-project-manager MCP server. Use for backlog triage, PRD-to-issue breakdown, sprint planning, human or AI-agent delegation, cross-agent handoffs, progress/risk reporting, review gates, and blocked or stale task recovery."
+      "id": "rigerc/custom-skills/github-project-manager",
+      "name": "github-project-manager",
+      "path": "skills/github-project-manager/SKILL.md",
+      "description": "Manage GitHub software-delivery work using the gh CLI and role-based T3 Code orchestration. Discover providers/models, explicitly ask which provider and model to assign to each active agent role before delegation, and coordinate scoped child tasks through orchestrator_capabilities, delegate_task, and task_status. Use for issue triage, backlog grooming, GitHub Projects v2 boards, sprint and milestone planning, dependencies, parallel implementation, PR and CI coordination, standups, status reports, and releases. Trigger on gh issue, gh pr, gh project, kanban, sprint, project management, delegating code work, or coordinating multiple agent tasks."
     },
     {
       "id": "rigerc/custom-skills/gum-cli",
@@ -43,6 +44,12 @@
       "name": "knap-skill",
       "path": "skills/knap-skill/SKILL.md",
       "description": "Write, explain, validate, and render Knap templates for Markdown or text output. Use for Knap variables, filters, conditions, loops, local assignments, CLI rendering, or batch generation; do not apply to unrelated Jinja, Liquid, or Mustache templates."
+    },
+    {
+      "id": "rigerc/custom-skills/questlog-quests",
+      "name": "questlog-quests",
+      "path": "skills/questlog-quests/SKILL.md",
+      "description": "Create, edit, review, migrate, and troubleshoot Minecraft Questlog configuration. Use for quests, questlines, chapters, objectives, rewards, quest UI/display settings, and config/questlog files; also use when planning modpack progression, auditing existing Questlog content, or diagnosing missing, broken, stuck, or instantly-completing quests."
     },
     {
       "id": "rigerc/custom-skills/readme-crafter-skill",
